@@ -21,6 +21,9 @@ create index if not exists demo_orders_date_idx on public.demo_orders ((data->>'
 alter table public.demo_orders enable row level security;
 alter table public.demo_config enable row level security;
 
+-- Neue Supabase-Projekte geben Tabellen nicht mehr automatisch für die API frei.
+grant select, insert, update, delete on public.demo_orders, public.demo_config to anon, authenticated;
+
 drop policy if exists "demo orders" on public.demo_orders;
 create policy "demo orders" on public.demo_orders for all to anon using (true) with check (true);
 

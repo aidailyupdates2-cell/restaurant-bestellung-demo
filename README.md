@@ -8,7 +8,7 @@ Vorführ-Version einer Bestellseite mit Abholung per QR-Code für Restaurants. N
 
 ## Einrichtung
 1. In Supabase ein Projekt anlegen und `supabase-setup.sql` im SQL Editor ausführen.
-2. Project URL und anon public Key in `config.js` eintragen.
+2. Danach `supabase-sms.sql` ausführen, dann Project URL und publishable Key in `config.js` eintragen.
 3. GitHub Pages aktivieren: Settings > Pages > Branch `main`, Ordner `/ (root)`.
 
 Fotos: Pexels. Die Seite ist für Suchmaschinen gesperrt (`noindex`, `robots.txt`).
